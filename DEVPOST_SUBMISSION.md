@@ -13,8 +13,8 @@
 - **Tagline / Pitch (<= 60 chars):** `Sub-second ConversationRelay dispatcher for cold-chain trucks`
 - **Public Code Repository:** `https://github.com/cocvn157/dispatchpulse-twilio`
 - **Live App / Hosted Trigger Link (Testing Access):** `https://cocvn157.github.io/dispatchpulse-twilio/`
-- **Local Demo Video to Upload to YouTube (`< 3 min`, Public):** `C:\Users\NITRO\.gemini\antigravity\scratch\twilio-dispatchpulse\demo\dispatchpulse-demo.mp4`
-- **Direct CDN MP4 Backup:** Check jsDelivr URL after push on `media` branch.
+- **Local Demo Video to Upload to YouTube (`< 3 min`, Public):** `C:\Users\NITRO\.gemini\antigravity\scratch\twilio-dispatchpulse\demo\dispatchpulse-demo.mp4` (`27.63s`, `1280x720`, `1.72 MiB`)
+- **Direct CDN MP4 Backup (`HTTP 200`):** `https://cdn.jsdelivr.net/gh/cocvn157/dispatchpulse-twilio@0d9dd7b8b63404d9c9229346e889a36a5077c276/dispatchpulse-demo.mp4`
 
 ---
 
